@@ -12,11 +12,10 @@ The process mimics handshake and make network sharing seem effortless. This as o
 
 ## Interviews
 
-![Interview 1](https://drive.google.com/open?id=1kjqCsIkQoym5yyZDKr0DI_FenSsoLGdE)
-
 ### Robert Cohen
 33 years old
 System Administrator and MS student
+![Interview 1](https://github.com/funkymonk161994/SF-FinalProject/blob/master/Interview1.PNG)
 
 ### Would you use this app?
 Yes, I believe it has potential.
@@ -60,11 +59,12 @@ Facebook messenger.
 Email in professional or SMS in personal.
 
 
-![Interview 2](https://drive.google.com/open?id=16D_Kisn66Ck5Pa3AhPQUdnki7tRQfzx0)
-
 ## Christos
 24 years old
 IT administrator and MS student
+
+![Interview 2](https://github.com/funkymonk161994/SF-FinalProject/blob/master/Interview2.PNG)
+
 
 ### Would you use this app?
 Yes 
@@ -104,16 +104,16 @@ Email in professional caes SMS otherwise.
 
 ## Prototype Screenshot
 ### Create A Profile
-![Create  A Profile](https://drive.google.com/open?id=1qAdVQRGx70XWhMHuC4AG8DuUS4B68G1y)
+![Create  A Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/1-create-profile.png?raw=true)
 
 ### Send A Profile
-![Send A Profile](https://drive.google.com/open?id=1K7-umjz09Dwl6pJ17z6OSKM39ve43GwI)
+![Send A Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/2-send-profile.png?raw=true)
 
 ### After Sending A Profile
-![After Sending](https://drive.google.com/open?id=1-1nmvvsEp9vGposwGsBAx1anlwQfPOwZ)
+![After Sending](https://github.com/funkymonk161994/SF-FinalProject/blob/master/3-after-sending-profile.png)
 
 ### Add A Profile
-![Add Profile](https://drive.google.com/open?id=1MYMDFlXjoD8nlC7MTrFhlsypwSbYAxlX)
+![Add Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/4-add-profile.png)
 
 
 ## Draft of Final Presentation
