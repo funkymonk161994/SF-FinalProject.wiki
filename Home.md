@@ -15,50 +15,50 @@ The process mimics handshake and make network sharing seem effortless. This as o
 ![Interview 1](https://drive.google.com/open?id=1kjqCsIkQoym5yyZDKr0DI_FenSsoLGdE)
 
 ### Robert Cohen
-****33 years old
-****System Administrator and MS student
+**** 33 years old
+**** System Administrator and MS student
 
-****Would you use this app?
+**** Would you use this app?
 Yes, I believe it has potential.
 Yes 
 
-****When?
+**** When?
 bar
 Phone number, instagram
 
-****Classmates and job potential
+**** Classmates and job potential
 Email, github
 
 
-****Any issue with this idea? 
+**** Any issue with this idea? 
 It will be good to be able to separate your contacts list into groups, this way will be easier to keep separated your work network from your relatives for example.
 
 -accidental sending the wrong profile. Social pressure: fake profile solution
 
-****What do you do after receiving a business card?
+**** What do you do after receiving a business card?
 I usually keep it for a while and then, forgot why I took it or who that guy was.
 
-****Do you believe in business cards as a way to network?
+**** Do you believe in business cards as a way to network?
 No.
 No.
 
-****Why?
+**** Why?
 -Because after some time they’ll end up in the trash bin. You never contact someone from his or her business card.
 -because its paper it’s bulky, not practical, physical object. Paperless work.
 
-****Do you have or have you had a business cards?
+**** Do you have or have you had a business cards?
 No
--No
 
-****Would you like to have a reminder and/or tag after meeting a person, follow up?
+
+**** Would you like to have a reminder and/or tag after meeting a person, follow up?
 That would be amazing.
 Amazing.
 
-****What do you do after exchanging contact info with somebody?
+**** What do you do after exchanging contact info with somebody?
 Look it up in linkedin or facebook.
 Stalk them.
 
-****Preferred 1st way to contact?
+**** Preferred 1st way to contact?
 Facebook messenger.
 Email in professional or SMS in personal.
 
@@ -66,34 +66,34 @@ Email in professional or SMS in personal.
 ![Interview 2](https://drive.google.com/open?id=16D_Kisn66Ck5Pa3AhPQUdnki7tRQfzx0)
 
 ## Christos
-****24 years old
-****IT administrator and MS student
+**** 24 years old
+**** IT administrator and MS student
 
-****Would you use this app?
+**** Would you use this app?
 Yes 
 
-****When?
+**** When?
 In a bar to get a potential date’s phone number, instagram, also in a networking event or knowing someone important to make a business or get a job from.
 
-****Any issue with this idea? 
+**** Any issue with this idea? 
 Would be good to have and undo or confirmation message in case I accidentally send the wrong profile.
 
-****Do you believe in business cards as a way to network?
+**** Do you believe in business cards as a way to network?
 No.
 
-****Why?
+**** Why?
 Because the paper is bulky, not practical, most of them are not well designed, it’s another physical object that you have to carry and it’s not a green solution.
 
-****Do you have or have you had a business cards?
+**** Do you have or have you had a business cards?
 No.
 
-****Would you like to have a reminder or follow up and/or tag after meeting a person?
+**** Would you like to have a reminder or follow up and/or tag after meeting a person?
 That would be nice, no app does that.
 
-****What do you do after exchanging contact info with somebody?
+**** What do you do after exchanging contact info with somebody?
 Look for his/her profile in other platforms.
 
-****Preferred 1st way to contact?
+**** Preferred 1st way to contact?
 Email in professional caes SMS otherwise.
 
 ### Video Pitch
