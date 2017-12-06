@@ -106,8 +106,11 @@ Email in professional caes SMS otherwise.
 ### Create A Profile
 ![Create  A Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/1-create-profile.png?raw=true)
 
-### Send A Profile
-![Send A Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/2-send-profile.png?raw=true)
+### Ready to Write your Info with Custom Message
+![Write A Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/Read-write-Screenshot.png)
+
+### Read a Profile
+![Read A Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/readNFC.png)
 
 ### After Sending A Profile
 ![After Sending](https://github.com/funkymonk161994/SF-FinalProject/blob/master/3-after-sending-profile.png)
