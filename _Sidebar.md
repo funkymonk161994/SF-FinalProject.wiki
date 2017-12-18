@@ -1,13 +1,9 @@
-# Menu
+# External Links
 
-[Home](https://github.com/funkymonk161994/SF-FinalProject/wiki)
+[Market Research]
 
-[Interview 1](https://github.com/funkymonk161994/SF-FinalProject/wiki/Interview-wit-Robert)
+[Buyer Persona]
 
-[Interview 2](https://github.com/funkymonk161994/SF-FinalProject/wiki/Interview-with-Christos)
+[Pitch Video](https://drive.google.com/file/d/1IXFl335Ju3n_LNRT3cr-FhdyAczgl44F/view?usp=sharing)
 
-[Video Pitch (1min)](https://drive.google.com/file/d/1IXFl335Ju3n_LNRT3cr-FhdyAczgl44F/view?usp=sharing)
-
-Screenshots
-
-Presentation
+[Presentation]
