@@ -1,0 +1,1 @@
+Use sidebar menus to navigate through the wiki
