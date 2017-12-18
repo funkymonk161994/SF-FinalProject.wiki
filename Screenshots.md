@@ -14,10 +14,10 @@
 
 ![After Sending](https://github.com/funkymonk161994/SF-FinalProject/blob/master/images/screenshots/low-res/3-after-sending-profile.png)
 
-### Read someonelse's profile
+### Read someonelse profile
 
 ![Read A Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/images/screenshots/low-res/readNFC.png)
 
-### Add someonelse's Profile
+### Add someonelse Profile
 
 ![Add Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/images/screenshots/low-res/4-add-profile.png)
