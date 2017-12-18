@@ -16,7 +16,8 @@ The process mimics handshake and makes network sharing seem effortless. This as 
 
 ## References
 
-
+- Pichler, R., & Limited, P. (2012). A Persona Template for Agile Product Management. Roman Pichler. Retrieved 18 December 2017, from http://www.romanpichler.com/blog/persona-template-for-agile-product-management/
+- Deploy or Die—Media Lab Director’s New Motto | alum.mit.edu. (2014). Alum.mit.edu. Retrieved 18 December 2017, from https://alum.mit.edu/slice/deploy-or-die-media-lab-directors-new-motto
 
 
 
