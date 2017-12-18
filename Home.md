@@ -1,8 +1,8 @@
-### 140 Tweetpitch
+## Idea in a 140 Tweetpitch
 
 Android App that allows you to quickly exchange your profile by just tapping your phone (using NFC) to facilitate the networking process
 
-### Description
+## Description
 
 Nowadays, almost every professional owns a mobile phone that uses for several reasons, one of the most used is to socialize and connect with his social using social media.
 
@@ -13,6 +13,8 @@ Another factor is that even if we do send out our resumes or exchange business c
 For the prototype purposes, it allows you to share your name and URL (can be to website or LinkedIn or Facebook), as per your preference with another person just by the tap of the device.
 
 The process mimics handshake and makes network sharing seem effortless. This as of now utilizes NFC to connect provide the data exchange but can take many forms as the application develops for several segmented marketplaces.
+
+## References
 
 
 
