@@ -1,4 +1,4 @@
-![Interview 1](https://github.com/funkymonk161994/SF-FinalProject/blob/master/Interview2.PNG)
+![Interview 1](https://github.com/funkymonk161994/SF-FinalProject/blob/master/images/interviews/Interview2.PNG)
 
 **Name:** Christos Zikopoulus
 
@@ -18,7 +18,7 @@ In a bar to get a potential date’s phone number, Instagram, also in a networki
 
 **Do you see any issue when using this app?**
 
-Would be good to have and undo button and/or confirmation message in case I accidentally send the wrong data.
+Would be good to have an undo button and/or confirmation message in case I accidentally send the wrong data.
 
 **What do you do after receiving a business card?**
 
