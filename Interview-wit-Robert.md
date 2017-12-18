@@ -1,4 +1,4 @@
-![Interview 1](https://github.com/funkymonk161994/SF-FinalProject/blob/master/Interview1.PNG)
+![Interview 1](https://github.com/funkymonk161994/SF-FinalProject/blob/master/images/interviews/Interview1.PNG)
 
 **Name:** Robert Cohen
 
