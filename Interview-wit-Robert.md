@@ -1,46 +1,48 @@
-### Robert Cohen
-33 years old
-System Administrator and MS student
 ![Interview 1](https://github.com/funkymonk161994/SF-FinalProject/blob/master/Interview1.PNG)
 
-### Would you use this app?
+**Name:** Robert Cohen
+
+**Age:** 33 years old
+
+**Occupation:** System Administrator and an MS student
+
+# Questions
+
+**Would you use this app?**
+
 Yes, I believe it has potential.
-Yes 
 
-### When?
-* bar - Phone number, Instagram
+**When?**
 
-* Classmates and job potential - Email, GitHub
+In a bar to exchange my phone number or Instagram account or among classmates or if I see a job opportunity, I'll exchange my e-mail or GitHub.
 
+**Do you see any issue when using this app?**
 
-### Any issue with this idea? 
-It will be good to be able to separate your contacts list into groups, this way will be easier to keep separate your work network from your relatives for example.
-* accidental sending the wrong profile. Social pressure: fake profile solution
+It will be good to be able to separate your contacts list into groups, this way will be easier to keep separate your work network from your relatives for example. There's also a risk of accidentally sending the wrong profile. Having a fake profile might also help to "share your contact" when you actually don't want to do it.
 
-### What do you do after receiving a business card?
-I usually keep it for a while and then, forgot why I took it or who that guy was.
+**What do you do after receiving a business card?**
 
-### Do you believe in business cards as a way to network?
-No.
+I usually keep it for a while and then I forgot why I took it or who that person was.
+
+**Do you believe in business cards as a way to network?**
 No.
 
-### Why?
-* Because after some time they’ll end up in the trash bin. You never contact someone from his or her business card.
-* because its paper it’s bulky, not practical, physical object. Paperless work.
+**Why?**
 
-### Do you have or have you had business cards?
+Because after some time they’ll end up in the trash bin. You never contact someone from his or her business card. Also because it's paper it’s bulky, not practical, physical object. Paperless work.
+
+**Do you have or have you ever had business cards?**
+
 No
 
+**Would you like to have a reminder and/or tag after meeting a person, follow up?**
 
-### Would you like to have a reminder and/or tag after meeting a person, follow up?
-That would be amazing.
-Amazing.
+That would be very useful.
 
-### What do you do after exchanging contact info with somebody?
-Look it up on LinkedIn or Facebook.
-Stalk them.
+**What do you do after exchanging contact info with somebody?**
 
-### Preferred 1st way to contact?
+I either look it up on Linkedin or Facebook, depending on how close they are to me.
+
+**What is your preferred way to contact and be contacted?**
+
 Facebook messenger.
-Email in professional or SMS in personal.
-
