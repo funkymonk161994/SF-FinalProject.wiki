@@ -2,7 +2,7 @@
 
 Android App that allows you to quickly exchange your profile by just tapping your phone (using NFC) to facilitate the networking process
 
-#### Description
+### Description
 
 Nowadays, almost every professional owns a mobile phone that uses for several reasons, one of the most used is to socialize and connect with his social using social media.
 
