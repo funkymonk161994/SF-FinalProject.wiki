@@ -1,9 +1,9 @@
-# External Links
+### **External Links**
 
-[Market Research] (https://drive.google.com/open?id=1s1F6J7I-T5TOfFVz6ldkKqXctAmgNyKamk-rBcJWcnY)
+[Market Research](https://drive.google.com/open?id=1s1F6J7I-T5TOfFVz6ldkKqXctAmgNyKamk-rBcJWcnY)
 
-[Buyer Persona] (https://drive.google.com/open?id=1s1F6J7I-T5TOfFVz6ldkKqXctAmgNyKamk-rBcJWcnY)
+[Buyer Persona](https://drive.google.com/open?id=1s1F6J7I-T5TOfFVz6ldkKqXctAmgNyKamk-rBcJWcnY)
 
 [Pitch Video](https://drive.google.com/file/d/1IXFl335Ju3n_LNRT3cr-FhdyAczgl44F/view?usp=sharing)
 
-[Presentation] (https://drive.google.com/open?id=1-HpTaPGjPsUJ_g8niaCILAbAzbCubeZbnFOU3WciDIE)
+[Presentation](https://drive.google.com/open?id=1-HpTaPGjPsUJ_g8niaCILAbAzbCubeZbnFOU3WciDIE)
