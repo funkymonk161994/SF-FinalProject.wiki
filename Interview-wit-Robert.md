@@ -12,6 +12,7 @@
 
 Yes, I believe it has potential.
 
+
 **When?**
 
 In a bar to exchange my phone number or Instagram account or among classmates or if I see a job opportunity, I'll exchange my e-mail or GitHub.
@@ -25,6 +26,7 @@ It will be good to be able to separate your contacts list into groups, this way 
 I usually keep it for a while and then I forgot why I took it or who that person was.
 
 **Do you believe in business cards as a way to network?**
+
 No.
 
 **Why?**
