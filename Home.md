@@ -1,8 +1,6 @@
-## Idea in a 140 Tweetpitch
+Android App that allows you to quickly exchange your profile by just tapping your phone (using NFC) to facilitate the networking process.
 
-Android App that allows you to quickly exchange your profile by just tapping your phone (using NFC) to facilitate the networking process
-
-## Description
+# Idea
 
 Nowadays, almost every professional owns a mobile phone that uses for several reasons, one of the most used is to socialize and connect with his social using social media.
 
@@ -14,7 +12,7 @@ For the prototype purposes, it allows you to share your name and URL (can be to 
 
 The process mimics handshake and makes network sharing seem effortless. This as of now utilizes NFC to connect provide the data exchange but can take many forms as the application develops for several segmented marketplaces.
 
-## References
+# References
 
 - Pichler, R., & Limited, P. (2012). A Persona Template for Agile Product Management. Roman Pichler. Retrieved 18 December 2017, from http://www.romanpichler.com/blog/persona-template-for-agile-product-management/
 - Deploy or Die—Media Lab Director’s New Motto | alum.mit.edu. (2014). Alum.mit.edu. Retrieved 18 December 2017, from https://alum.mit.edu/slice/deploy-or-die-media-lab-directors-new-motto
