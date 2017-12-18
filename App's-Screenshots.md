@@ -1,5 +1,7 @@
+<img src="https://github.com/funkymonk161994/SF-FinalProject/blob/master/1-create-profile.png " width="48">
+
 ### Create A Profile
-![Create  A Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/1-create-profile.png | width=100)
+![Create  A Profile](| width=100)
 
 ### Ready to Write your Info with Custom Message
 ![Write A Profile](https://github.com/funkymonk161994/SF-FinalProject/blob/master/Read-write-Screenshot.png)
