@@ -1,4 +1,4 @@
-# Self's Wiki
+# 140 Tweetpitch
 
 Android App that allows you to quickly exchange your profile by just tapping your phone (using NFC) to facilitate the networking process
 
