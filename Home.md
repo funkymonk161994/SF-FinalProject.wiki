@@ -1,16 +1,28 @@
 Android App that allows you to quickly exchange your profile by just tapping your phone (using NFC) to facilitate the networking process.
 
-# Idea
+# About the Idea
 
-Nowadays, almost every professional owns a mobile phone that uses for several reasons, one of the most used is to socialize and connect with his social using social media.
+## The Problem we are trying to solve
 
-But one habit still seems to be same is that we’re still using business cards to exchange contacts in networking event or sending out resumes in a career fair. It works but with the shift of technology to make everything paperless and fast why not apply the same to this process of a handshake and ease the process of sharing your contact effortlessly.
+The problem of sharing a customized profile of you in a more practical way than traditional methods. Some daily life examples that can be replaced by using this app are Handshaking and saying out loud your phone number, giving a business card in a networking event, writing your crush Instagram on a napkin.
 
-Another factor is that even if we do send out our resumes or exchange business cards the details barely serve the purpose, for instance, the photographer will never be able to showcase his/her true talent on a piece of paper and a businessman will not have time to go through all the contact cards he/she collected at a trade fair or networking event. This is where this app serves a big advantage.
+## Our customers’ needs
 
-For the prototype purposes, it allows you to share your name and URL (can be to website or LinkedIn or Facebook), as per your preference with another person just by the tap of the device.
+We know for sure that humans are social beings and we know for sure that all our customers are constantly meeting new people. We also know that we all have a small part of our true nature allocated in several places (resume, portfolio, stories, post, twits, thoughts, memories, papers, and so on). 
 
-The process mimics handshake and makes network sharing seem effortless. This as of now utilizes NFC to connect provide the data exchange but can take many forms as the application develops for several segmented marketplaces.
+Our customers need a place that allows them to quickly share their best impression. This will for sure help them to present better by only sharing one profile in a simple way.
+
+## The solution 
+
+Our application is called Self, this name was inspired by the Jungian Model of the Psyche. The main idea was to build a mobile app that tackles our user’s problems and needs by allowing them to quickly exchange their profile as easy as tapping phones (using NFC).
+
+## Major Features
+
+- Create Profile
+- Save Profile
+- Sharing Profile
+- Add external Profile
+
 
 # References
 
