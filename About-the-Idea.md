@@ -12,7 +12,7 @@ Our customers need a place that allows them to quickly share their best impressi
 
 Our application is called Self, this name was inspired by the Jungian Model of the Psyche. The main idea was to build a mobile app that tackles our user’s problems and needs by allowing them to quickly exchange their profile as easy as tapping phones (using NFC).
 
-This solution is unique because there is no app that uses NFC to exchange people's profile. Similar solutions in the market uses different mediums to exchange this information. See our [market reasearch](https://docs.google.com/presentation/d/1-HpTaPGjPsUJ_g8niaCILAbAzbCubeZbnFOU3WciDIE/) to learn more
+This solution is unique because there is no app that uses NFC to exchange people's profile. Similar solutions in the market uses different mediums to exchange this information. See our [market reasearch](https://docs.google.com/presentation/d/1-HpTaPGjPsUJ_g8niaCILAbAzbCubeZbnFOU3WciDIE/) to learn more.
 
 # Major Features
 
